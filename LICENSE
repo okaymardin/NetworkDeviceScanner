@@ -1,0 +1,316 @@
+NETWORKDEVICESCANNER (AĞ CİHAZ TARAYICI)
+SON KULLANICI LİSANS SÖZLEŞMESİ VE SORUMLULUK REDDİ BEYANI
+
+Telif Hakkı (c) 2026 Okay. Tüm hakları saklıdır.
+
+Türkçe metin esastır. İngilizce çeviri yalnızca bilgi amaçlıdır; iki metin
+arasında çelişki olması halinde Türkçe metin geçerlidir.
+
+ÖNEMLİ: YAZILIMI İNDİRMEDEN, KURMADAN, ÇALIŞTIRMADAN VEYA HERHANGİ BİR ŞEKİLDE
+KULLANMADAN ÖNCE BU SÖZLEŞMEYİ DİKKATLİCE OKUYUNUZ. YAZILIMI İNDİRMENİZ,
+ÇALIŞTIRMANIZ VEYA KULLANMANIZ, BU SÖZLEŞMENİN TÜM HÜKÜMLERİNİ OKUDUĞUNUZ,
+ANLADIĞINIZ VE KAYITSIZ ŞARTSIZ KABUL ETTİĞİNİZ ANLAMINA GELİR. KABUL
+ETMİYORSANIZ YAZILIMI KULLANMAYINIZ VE BULUNDUĞU TÜM CİHAZLARDAN SİLİNİZ.
+
+-------------------------------------------------------------------------------
+1. TANIMLAR
+-------------------------------------------------------------------------------
+1.1. "Hak Sahibi": Yazılımın tüm fikri ve sınai mülkiyet haklarının sahibi
+     olan Okay'dır.
+1.2. "Yazılım": NetworkDeviceScanner (Ağ Cihaz Tarayıcı) adlı bilgisayar
+     programı; kaynak kodu, derlenmiş çalıştırılabilir dosyaları (exe),
+     gömülü veri dosyaları, belgeleri, güncellemeleri ve sonraki tüm
+     sürümleriyle birlikte bütünüdür.
+1.3. "Kullanıcı": Yazılımı herhangi bir şekilde edinen, indiren, çalıştıran
+     veya kullanan gerçek ya da tüzel kişidir.
+1.4. "Ağ": Yazılımın çalıştırıldığı cihazın bağlı olduğu yerel alan ağı ve
+     bu ağdaki tüm cihazlardır.
+
+-------------------------------------------------------------------------------
+2. MÜLKİYET VE HAKLARIN SAKLI TUTULMASI
+-------------------------------------------------------------------------------
+2.1. Yazılım, 5846 sayılı Fikir ve Sanat Eserleri Kanunu ve ilgili
+     uluslararası sözleşmeler kapsamında korunan bir eserdir. Yazılım
+     üzerindeki tüm mali ve manevi haklar münhasıran Hak Sahibine aittir.
+2.2. Bu Sözleşme bir satış değil, sınırlı bir kullanım izni (lisans)
+     sözleşmesidir. Bu Sözleşmede açıkça tanınmayan hiçbir hak Kullanıcıya
+     devredilmiş veya tanınmış sayılmaz; tüm haklar Hak Sahibi tarafından
+     saklı tutulur.
+
+-------------------------------------------------------------------------------
+3. KULLANIM İZNİ
+-------------------------------------------------------------------------------
+3.1. Hak Sahibi, Kullanıcıya; Yazılımın derlenmiş çalıştırılabilir halini,
+     yalnızca bu Sözleşme hükümlerine uygun olarak, münhasır olmayan,
+     devredilemez, alt lisans verilemez, bedelsiz ve her zaman geri
+     alınabilir şekilde kullanma izni verir.
+3.2. Yazılım yalnızca Kullanıcının sahibi olduğu, yönettiği veya tarama
+     yapmak için sahibinden ya da yetkili yöneticisinden açık ve önceden
+     izin aldığı Ağlarda kullanılabilir.
+3.3. Kaynak koduna erişim, ancak Hak Sahibinin açık izniyle mümkündür ve
+     bu erişim kaynak kodu üzerinde ayrıca bir kullanım, değiştirme veya
+     dağıtım hakkı doğurmaz.
+
+-------------------------------------------------------------------------------
+4. YASAKLAR
+-------------------------------------------------------------------------------
+Hak Sahibinin önceden verilmiş yazılı izni olmaksızın Kullanıcı:
+4.1. Yazılımı veya herhangi bir parçasını çoğaltamaz, kopyalayamaz,
+     değiştiremez, uyarlayamaz, çeviremez, işleyemez;
+4.2. Yazılımı satamaz, kiralayamaz, ödünç veremez, dağıtamaz, yayımlayamaz,
+     üçüncü kişilerin erişimine açamaz veya herhangi bir şekilde devredemez;
+4.3. Yürürlükteki emredici hükümlerin açıkça izin verdiği haller dışında
+     Yazılımı tersine mühendisliğe tabi tutamaz, kaynak koda dönüştüremez
+     (decompile) veya parçalarına ayıramaz (disassemble);
+4.4. Yazılımdaki telif hakkı, lisans ve sorumluluk reddi bildirimlerini
+     kaldıramaz, gizleyemez veya değiştiremez;
+4.5. Yazılımı; yetkisiz erişim, bilişim sistemlerinin işleyişini engelleme
+     veya bozma, kişisel verilerin hukuka aykırı olarak elde edilmesi,
+     gözetim, takip veya başka herhangi bir hukuka aykırı amaçla
+     kullanamaz.
+
+-------------------------------------------------------------------------------
+5. YAZILIMIN NİTELİĞİ VE KULLANICININ YÜKÜMLÜLÜKLERİ
+-------------------------------------------------------------------------------
+5.1. Yazılım; Ağdaki cihazları tespit etmek için ICMP (ping), ARP, DNS,
+     NetBIOS, mDNS, SSDP/UPnP, SNMP ve DHCP protokollerini kullanır, cihazlara
+     TCP bağlantı denemeleri (port taraması) yapar, cihazların web
+     arayüzlerinden ve servislerinden bilgi okur ve Ağdaki DHCP isteklerini
+     pasif olarak dinler. Ayrıca MAC adresi üreticisini belirlemek amacıyla
+     MAC adresinin ilk üç baytını üçüncü taraf bir çevrimiçi hizmete
+     (api.macvendors.com) gönderebilir.
+5.2. Bu işlemler; bazı ağlarda, kurumlarda veya ülkelerde izne tabi
+     olabilir, güvenlik sistemlerince saldırı olarak algılanabilir, ağ
+     cihazlarında uyarı, engelleme veya hizmet kesintisine yol açabilir.
+5.3. Kullanıcı; Yazılımı kullanmadan önce ilgili Ağı tarama yetkisine sahip
+     olduğunu teyit etmek, gerekli tüm izinleri almak ve başta 5237 sayılı
+     Türk Ceza Kanunu'nun bilişim alanındaki suçlara ilişkin hükümleri
+     (m. 243-245), 6698 sayılı Kişisel Verilerin Korunması Kanunu, 5651
+     sayılı Kanun ve 5846 sayılı Fikir ve Sanat Eserleri Kanunu olmak üzere
+     yürürlükteki tüm mevzuata, işveren ve kurum politikalarına ve ağ
+     kullanım koşullarına uymakla bizzat ve münhasıran yükümlüdür.
+5.4. Yazılım aracılığıyla elde edilen ve kişisel veri niteliği taşıyabilecek
+     her türlü bilginin (cihaz adları, MAC ve IP adresleri, kullanıcı adları
+     vb.) işlenmesinden doğan veri sorumlusu yükümlülükleri tamamen
+     Kullanıcıya aittir.
+
+-------------------------------------------------------------------------------
+6. GARANTİ REDDİ
+-------------------------------------------------------------------------------
+6.1. YAZILIM, "OLDUĞU GİBİ" VE "MEVCUT HALİYLE" SUNULMAKTADIR. HAK SAHİBİ;
+     YAZILIMIN TİCARİ ELVERİŞLİLİĞİ, BELİRLİ BİR AMACA UYGUNLUĞU, DOĞRULUĞU,
+     GÜVENİLİRLİĞİ, KESİNTİSİZ VEYA HATASIZ ÇALIŞACAĞI, GÜVENLİ OLDUĞU,
+     ÜÇÜNCÜ KİŞİ HAKLARINI İHLAL ETMEDİĞİ VE ÜRETTİĞİ SONUÇLARIN (CİHAZ
+     ADLARI, ÜRETİCİ, İŞLETİM SİSTEMİ VE CİHAZ TÜRÜ TAHMİNLERİ DAHİL) DOĞRU
+     VEYA EKSİKSİZ OLDUĞU KONULARINDA AÇIK VEYA ÖRTÜLÜ HİÇBİR GARANTİ,
+     TAAHHÜT VEYA BEYANDA BULUNMAZ.
+6.2. Yazılımın ürettiği tüm bilgi ve tahminler yalnızca bilgilendirme
+     amaçlıdır ve hiçbir karar için tek başına dayanak alınmamalıdır.
+6.3. Hak Sahibinin Yazılıma destek, bakım, güncelleme veya hata düzeltmesi
+     sağlama yükümlülüğü yoktur.
+
+-------------------------------------------------------------------------------
+7. SORUMLULUĞUN REDDİ VE SINIRLANDIRILMASI
+-------------------------------------------------------------------------------
+7.1. YAZILIMIN KULLANIMINDAN, KULLANILAMAMASINDAN VEYA KULLANIM SONUÇLARINDAN
+     DOĞAN TÜM SORUMLULUK MÜNHASIRAN KULLANICIYA AİTTİR. KULLANICI, YAZILIMI
+     TAMAMEN KENDİ İRADESİYLE, KENDİ SORUMLULUĞUNDA VE RİSKİ KENDİSİNE AİT
+     OLMAK ÜZERE KULLANDIĞINI KABUL EDER.
+7.2. YÜRÜRLÜKTEKİ MEVZUATIN İZİN VERDİĞİ AZAMİ ÖLÇÜDE, HAK SAHİBİ; SÖZLEŞME,
+     HAKSIZ FİİL, KUSURSUZ SORUMLULUK VEYA BAŞKA HERHANGİ BİR HUKUKİ SEBEBE
+     DAYANILSIN DAYANILMASIN, YAZILIMDAN VEYA YAZILIMIN KULLANIMINDAN
+     KAYNAKLANAN VEYA BUNUNLA BAĞLANTILI OLAN HİÇBİR ZARARDAN SORUMLU
+     DEĞİLDİR. BU KAPSAMDA, SINIRLAMA OLMAKSIZIN:
+     a) doğrudan, dolaylı, arızi, özel, örnek niteliğindeki veya sonuç
+        olarak ortaya çıkan zararlar;
+     b) veri kaybı veya bozulması, kâr veya gelir kaybı, iş kaybı, itibar
+        kaybı, iş kesintisi;
+     c) ağ, cihaz veya sistemlerde arıza, yavaşlama, kesinti, engellenme
+        veya güvenlik ihlali;
+     d) Kullanıcının yetkisiz tarama, izinsiz bilgi toplama veya mevzuata
+        aykırı kullanımından doğan idari, hukuki ve cezai sonuçlar;
+     e) üçüncü kişilerin Kullanıcıya veya Hak Sahibine yönelteceği her türlü
+        talep, dava ve takip;
+     f) üçüncü taraf hizmetlerin (çevrimiçi üretici sorgulama hizmeti dahil)
+        erişilemezliği, hatası veya bu hizmetlere gönderilen veriler
+     nedeniyle Hak Sahibine hiçbir sorumluluk yüklenemez. Bu sorumsuzluk,
+     Hak Sahibine söz konusu zararların ihtimali önceden bildirilmiş olsa
+     dahi geçerlidir.
+7.3. Bu madde, 6098 sayılı Türk Borçlar Kanunu'nun 115. maddesi başta olmak
+     üzere, sorumluluğun önceden kaldırılmasını veya sınırlandırılmasını
+     yasaklayan emredici hükümlerin izin verdiği azami ölçüde uygulanır.
+     Herhangi bir hükmün emredici hükümler nedeniyle uygulanamaması halinde
+     Hak Sahibinin sorumluluğu, kanunen izin verilen en dar kapsamla ve
+     Kullanıcının Yazılım için Hak Sahibine fiilen ödediği bedelle (bedelsiz
+     edinimlerde sıfır) sınırlıdır.
+
+-------------------------------------------------------------------------------
+8. TAZMİN
+-------------------------------------------------------------------------------
+8.1. Kullanıcı; Yazılımı bu Sözleşmeye veya mevzuata aykırı kullanması
+     nedeniyle Hak Sahibine karşı üçüncü kişilerce ileri sürülebilecek her
+     türlü talep, dava, takip, idari yaptırım, zarar, masraf ve avukatlık
+     ücretinden Hak Sahibini ari tutmayı ve Hak Sahibinin bu nedenle uğradığı
+     tüm zararları ilk talepte derhal tazmin etmeyi kabul ve taahhüt eder.
+
+-------------------------------------------------------------------------------
+9. ÜÇÜNCÜ TARAF BİLEŞENLER VE HİZMETLER
+-------------------------------------------------------------------------------
+9.1. Yazılımda gömülü olarak bulunan MAC adresi üretici listesi, IEEE kayıt
+     verilerinden (Wireshark "manuf" listesi aracılığıyla) derlenmiştir. Bu
+     veriler üzerindeki haklar ilgili hak sahiplerine aittir ve bu Sözleşme
+     ile bunlar üzerinde herhangi bir hak tanınmaz.
+9.2. Yazılımın kullanabileceği üçüncü taraf çevrimiçi hizmetler, ilgili
+     sağlayıcıların kendi kullanım koşullarına tabidir. Hak Sahibi bu
+     hizmetlerin içeriği, sürekliliği ve veri işleme uygulamalarından
+     sorumlu değildir.
+9.3. Yazılım, Microsoft .NET çalışma ortamını içerir; bu bileşen kendi lisans
+     koşullarına tabidir.
+
+-------------------------------------------------------------------------------
+10. SÜRE VE FESİH
+-------------------------------------------------------------------------------
+10.1. Bu Sözleşme, Yazılımın ilk kullanımıyla yürürlüğe girer ve feshedilene
+      kadar yürürlükte kalır.
+10.2. Kullanıcının bu Sözleşme hükümlerinden herhangi birine aykırı
+      davranması halinde kullanım izni, herhangi bir bildirime gerek
+      olmaksızın kendiliğinden sona erer. Hak Sahibi kullanım iznini dilediği
+      zaman geri alabilir.
+10.3. Sona erme halinde Kullanıcı Yazılımı derhal kullanmayı bırakmak ve
+      Yazılımın tüm kopyalarını yok etmekle yükümlüdür. 6., 7., 8. ve 11.
+      maddeler sona ermeden sonra da yürürlükte kalır.
+
+-------------------------------------------------------------------------------
+11. UYGULANACAK HUKUK VE YETKİ
+-------------------------------------------------------------------------------
+11.1. Bu Sözleşme Türkiye Cumhuriyeti hukukuna tabidir.
+11.2. Bu Sözleşmeden doğan uyuşmazlıklarda Türkiye Cumhuriyeti mahkemeleri
+      ve icra daireleri yetkilidir. Kullanıcının tüketici sıfatını taşıdığı
+      hallerde 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un emredici
+      yetki ve görev hükümleri saklıdır.
+
+-------------------------------------------------------------------------------
+12. ÇEŞİTLİ HÜKÜMLER
+-------------------------------------------------------------------------------
+12.1. Bu Sözleşmenin herhangi bir hükmünün geçersiz veya uygulanamaz
+      sayılması, diğer hükümlerin geçerliliğini etkilemez; geçersiz hüküm,
+      amacına en yakın geçerli hükümle değiştirilmiş sayılır.
+12.2. Hak Sahibinin bu Sözleşmeden doğan herhangi bir hakkını kullanmaması
+      veya geç kullanması, o haktan feragat ettiği anlamına gelmez.
+12.3. Bu Sözleşme, Yazılıma ilişkin taraflar arasındaki anlaşmanın
+      tamamıdır. Hak Sahibi bu Sözleşmeyi değiştirme hakkını saklı tutar;
+      değişiklikler, Yazılımın veya sözleşme metninin yeni sürümüyle
+      birlikte yayımlandığı tarihten itibaren geçerlidir.
+
+
+===============================================================================
+ENGLISH TRANSLATION (FOR INFORMATION ONLY - THE TURKISH TEXT PREVAILS)
+===============================================================================
+
+NETWORKDEVICESCANNER
+END USER LICENSE AGREEMENT AND DISCLAIMER OF LIABILITY
+
+Copyright (c) 2026 Okay. All rights reserved.
+
+IMPORTANT: BY DOWNLOADING, INSTALLING, RUNNING OR OTHERWISE USING THE SOFTWARE,
+YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD AND UNCONDITIONALLY ACCEPTED ALL
+TERMS OF THIS AGREEMENT. IF YOU DO NOT ACCEPT THEM, DO NOT USE THE SOFTWARE AND
+DELETE IT FROM ALL DEVICES.
+
+1. DEFINITIONS. "Rights Holder" means Okay, the owner of all intellectual
+   property rights in the Software. "Software" means the NetworkDeviceScanner
+   computer program, including its source code, compiled executables, embedded
+   data, documentation, updates and later versions. "User" means any natural
+   or legal person who obtains, downloads, runs or uses the Software.
+
+2. OWNERSHIP. The Software is a work protected under Turkish Law No. 5846 on
+   Intellectual and Artistic Works and applicable international treaties. All
+   rights are exclusively owned and reserved by the Rights Holder. This
+   Agreement is a limited licence, not a sale.
+
+3. LICENCE GRANT. The Rights Holder grants the User a non-exclusive,
+   non-transferable, non-sublicensable, free of charge and revocable licence
+   to use the compiled executable form of the Software, solely in accordance
+   with this Agreement and solely on networks that the User owns, administers,
+   or has express prior permission from the owner or authorised administrator
+   to scan. Access to the source code requires the Rights Holder's express
+   permission and grants no further rights.
+
+4. RESTRICTIONS. Without the Rights Holder's prior written consent, the User
+   may not copy, modify, adapt, translate, sell, rent, lend, distribute,
+   publish or otherwise transfer the Software; may not reverse engineer,
+   decompile or disassemble it except where mandatory law expressly permits;
+   may not remove or alter any copyright, licence or disclaimer notices; and
+   may not use the Software for unauthorised access, disruption of
+   information systems, unlawful collection of personal data, surveillance or
+   any other unlawful purpose.
+
+5. NATURE OF THE SOFTWARE AND USER OBLIGATIONS. The Software uses ICMP, ARP,
+   DNS, NetBIOS, mDNS, SSDP/UPnP, SNMP and DHCP, performs TCP connection
+   attempts (port scanning), reads information from device web interfaces and
+   services, passively listens to DHCP requests, and may send the first three
+   bytes of MAC addresses to a third-party online service (api.macvendors.com)
+   for vendor lookup. Such activities may require permission, may be detected
+   as attacks by security systems and may cause alerts, blocking or service
+   interruption. The User is solely and exclusively responsible for obtaining
+   all required permissions and for complying with all applicable laws
+   (including Turkish Penal Code Articles 243-245, Personal Data Protection
+   Law No. 6698, Law No. 5651 and Law No. 5846), employer and institutional
+   policies and network terms of use. The User bears all data controller
+   obligations for any personal data obtained through the Software.
+
+6. DISCLAIMER OF WARRANTIES. THE SOFTWARE IS PROVIDED "AS IS" AND "AS
+   AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+   NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, ACCURACY, RELIABILITY, UNINTERRUPTED OR ERROR-FREE OPERATION,
+   SECURITY, NON-INFRINGEMENT, OR THE ACCURACY OR COMPLETENESS OF ANY RESULTS
+   (INCLUDING DEVICE NAMES, VENDORS, OPERATING SYSTEM AND DEVICE TYPE
+   ESTIMATES). All results are for information only. The Rights Holder has no
+   obligation to provide support, maintenance, updates or fixes.
+
+7. LIMITATION OF LIABILITY. ALL RESPONSIBILITY ARISING FROM THE USE OF, OR
+   INABILITY TO USE, THE SOFTWARE LIES EXCLUSIVELY WITH THE USER, WHO USES IT
+   ENTIRELY AT THEIR OWN RISK. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE
+   LAW, THE RIGHTS HOLDER SHALL NOT BE LIABLE, WHETHER IN CONTRACT, TORT,
+   STRICT LIABILITY OR OTHERWISE, FOR ANY DAMAGES WHATSOEVER, INCLUDING
+   WITHOUT LIMITATION DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY OR
+   CONSEQUENTIAL DAMAGES; LOSS OR CORRUPTION OF DATA, PROFITS, REVENUE,
+   BUSINESS OR GOODWILL; BUSINESS INTERRUPTION; FAILURE, SLOWDOWN, BLOCKING OR
+   SECURITY BREACH OF NETWORKS, DEVICES OR SYSTEMS; ADMINISTRATIVE, CIVIL OR
+   CRIMINAL CONSEQUENCES OF UNAUTHORISED OR UNLAWFUL USE; THIRD-PARTY CLAIMS;
+   OR THE UNAVAILABILITY OR ERRORS OF THIRD-PARTY SERVICES, EVEN IF ADVISED OF
+   THE POSSIBILITY OF SUCH DAMAGES. This section applies to the maximum extent
+   permitted by mandatory provisions, including Article 115 of the Turkish
+   Code of Obligations No. 6098. Where any provision cannot be applied due to
+   mandatory law, the Rights Holder's liability is limited to the narrowest
+   extent permitted by law and to the amount actually paid by the User for
+   the Software (zero for free acquisition).
+
+8. INDEMNIFICATION. The User shall hold the Rights Holder harmless from, and
+   indemnify the Rights Holder upon first demand against, all claims, actions,
+   proceedings, administrative sanctions, damages, costs and legal fees
+   arising from use of the Software in breach of this Agreement or the law.
+
+9. THIRD-PARTY COMPONENTS AND SERVICES. The embedded MAC vendor list is
+   compiled from IEEE registry data (via the Wireshark "manuf" list); rights in
+   such data belong to their respective owners. Third-party online services
+   are subject to their providers' terms. The Software includes the Microsoft
+   .NET runtime, which is subject to its own licence terms.
+
+10. TERM AND TERMINATION. This Agreement takes effect upon first use. The
+    licence terminates automatically upon any breach and may be revoked by the
+    Rights Holder at any time. Upon termination the User must stop using and
+    destroy all copies of the Software. Sections 6, 7, 8 and 11 survive.
+
+11. GOVERNING LAW AND JURISDICTION. This Agreement is governed by the laws of
+    the Republic of Turkey. The courts and enforcement offices of the Republic
+    of Turkey have jurisdiction, without prejudice to mandatory provisions of
+    Consumer Protection Law No. 6502 where the User is a consumer.
+
+12. MISCELLANEOUS. If any provision is held invalid or unenforceable, the
+    remaining provisions remain in effect and the invalid provision shall be
+    replaced by the valid provision closest to its purpose. Failure to
+    exercise any right is not a waiver. This Agreement is the entire agreement
+    regarding the Software; the Rights Holder may amend it, with amendments
+    effective from publication with a new version of the Software or the
+    agreement text.
